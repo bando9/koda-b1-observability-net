@@ -2064,3 +2064,4 @@ E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaSto
 E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Api\obj\Debug\net10.0\KodaStore.Api.pdb
 E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Api\obj\Debug\net10.0\KodaStore.Api.genruntimeconfig.cache
 E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Api\obj\Debug\net10.0\ref\KodaStore.Api.dll
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Api\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore.dll

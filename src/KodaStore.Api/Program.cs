@@ -14,6 +14,7 @@ using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;
 using System.Threading.RateLimiting;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -28,10 +29,20 @@ builder.Services.AddProblemDetails(
         {
             context.ProblemDetails.Instance ??= context.HttpContext.Request.Path.Value;
 
-            context.ProblemDetails.Extensions["traceId"] = context.HttpContext.TraceIdentifier;
+            // context.ProblemDetails.Extensions["traceId"] = context.HttpContext.TraceIdentifier;
+            context.ProblemDetails.Extensions["correlationId"] = context.HttpContext.TraceIdentifier;
         };
     }
 );
+
+builder.Services.AddInfrastructure(builder.Configuration);
+builder.Services.AddHealthChecks()
+    .AddDbContextCheck<AppDbContext>(
+        name: "sql-server",
+        tags: new[] { "ready" }
+    );
+
+
 builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
 
 var jwtOption = builder.Configuration.GetSection(JwtOptions.SectionName).Get<JwtOptions>()
@@ -85,6 +96,7 @@ builder.Services.AddCors(option =>
         policy.WithOrigins(allowedOrigins)
         .AllowAnyHeader()
         .AllowAnyMethod()
+        .WithExposedHeaders(CorrelationIdMiddleware.HeaderName)
         .AllowCredentials();
     });
 });
@@ -226,6 +238,12 @@ if (app.Environment.IsDevelopment())
         options.EnableFilter();
     });
 }
+
+
+app.UseMiddleware<CorrelationIdMiddleware>();
+app.UseMiddleware<RequestTimingMiddleware>();
+
+
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 app.UseRouting();
@@ -239,6 +257,20 @@ app.UseAuthorization();
 
 app.UseRateLimiter();
  
+
+app.MapHealthChecks(
+    "/health/live",
+    new HealthCheckOptions
+    {
+        Predicate = _ => false
+    }
+    ).AllowAnonymous();
+
+app.MapHealthChecks("/health/ready", new HealthCheckOptions
+{
+    Predicate = check => check.Tags.Contains("ready")
+}).AllowAnonymous();
+
 
 app.MapControllers();
 app.MapControllerRoute(
