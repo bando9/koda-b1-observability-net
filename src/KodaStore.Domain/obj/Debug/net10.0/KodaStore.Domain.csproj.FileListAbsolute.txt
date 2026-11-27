@@ -68,3 +68,15 @@ E:\code\koda-projects\day18-w6-authsecurity\koda-b1-rbac-security\src\KodaStore.
 E:\code\koda-projects\day18-w6-authsecurity\koda-b1-rbac-security\src\KodaStore.Domain\obj\Debug\net10.0\refint\KodaStore.Domain.dll
 E:\code\koda-projects\day18-w6-authsecurity\koda-b1-rbac-security\src\KodaStore.Domain\obj\Debug\net10.0\KodaStore.Domain.pdb
 E:\code\koda-projects\day18-w6-authsecurity\koda-b1-rbac-security\src\KodaStore.Domain\obj\Debug\net10.0\ref\KodaStore.Domain.dll
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\bin\Debug\net10.0\KodaStore.Domain.deps.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\bin\Debug\net10.0\KodaStore.Domain.dll
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\bin\Debug\net10.0\KodaStore.Domain.pdb
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\KodaStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\KodaStore.Domain.AssemblyInfoInputs.cache
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\KodaStore.Domain.AssemblyInfo.cs
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\KodaStore.Domain.csproj.CoreCompileInputs.cache
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\KodaStore.Domain.sourcelink.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\KodaStore.Domain.dll
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\refint\KodaStore.Domain.dll
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\KodaStore.Domain.pdb
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\src\KodaStore.Domain\obj\Debug\net10.0\ref\KodaStore.Domain.dll

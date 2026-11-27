@@ -1,15 +1,18 @@
 ﻿using KodaStore.Application.DTOs;
 using KodaStore.Domain.Entities;
 using KodaStore.Application.Repositories;
+using Microsoft.Extensions.Logging;
 
 namespace KodaStore.Application.Services;
 
 public sealed class ProductService : IProductService
 {
     private readonly IProductRepository _repository;
-    public ProductService(IProductRepository repository)
+    private readonly ILogger<ProductService> _logger;
+    public ProductService(IProductRepository repository, ILogger<ProductService> logger )
     {
         _repository = repository;
+        _logger = logger;
     }
 
     // CREATE
@@ -42,21 +45,35 @@ public sealed class ProductService : IProductService
 
     public async Task<ProductResponse?> GetByCodeAsync(string productCode, CancellationToken cancellationToken)
     {
+        _logger.LogDebug("productCode : {productCode}",productCode);
         if (string.IsNullOrWhiteSpace(productCode
         ) || productCode.Trim().Length > 30)
         {
+            _logger.LogInformation("product wih productCode {productCode} not found.",productCode);
             return null;
         }
         var product = await _repository.GetByCodeAsync(productCode, cancellationToken);
-        return product is null ? null : ProductResponse.FromModel(product);
+
+        if(product is null)
+        {
+            _logger.LogInformation("product wih productCode {productCode} not found.",productCode);
+            return null;
+        }
+        
+        _logger.LogInformation("get product by {productCode} success.",productCode);
+        
+        return ProductResponse.FromModel(product);
     }
 
     // Update
     public async Task<ProductResponse?> UpdateAsync(string productCode, UpdateProductRequest request, CancellationToken cancellationToken)
     {
+        _logger.LogDebug("productCode: {productCode}",productCode);
         var product = new Product(productCode, request.Name, request.Price, request.Stock, request.CategoryId,request.Description);
 
         var updated = await _repository.TryUpdateAsync(product, cancellationToken);
+
+        _logger.LogDebug("product with productCode {productCode} success updated.",productCode);
 
         return updated ? ProductResponse.FromModel(product) : null;
     }

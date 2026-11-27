@@ -8,7 +8,7 @@ GET {{baseUrl}}/api/v1/products
 Accept: application/json
 
 ### Get Product By Code
-GET {{baseUrl}}/api/v1/products/P001
+GET {{baseUrl}}/api/v1/products/P005
 Accept: application/json
 
 ### POST Product
@@ -26,16 +26,17 @@ Content-Type: application/json
 }
 
 ### UPDATE DATA
-PUT {{baseUrl}}/api/v1/products/PR04
+PUT {{baseUrl}}/api/v1/products/P0090
 Accept: application/json
 Content-Type: application/json
 
 {
-    "name": "Bakso Urat",
-    "price": 15000,
-    "stock": 221,
-    "category": "Bakso",
-    "description": "Bakso pake urat sapi, rasa rada alot menggoda"
+    "productCode": "P005",
+    "name": "Keyboard + Mouse bundling",
+    "price": 27000,
+    "stock": 25,
+    "categoryId": 1,
+    "description": "keyboard sama mouse beli bareng lebih hemat"
 }
  
 ### Delete Product
