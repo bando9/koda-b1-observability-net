@@ -1,0 +1,58 @@
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\bin\Debug\net10.0\appsettings.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.staticwebassets.endpoints.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.exe
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.deps.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.runtimeconfig.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.dll
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.pdb
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.AssemblyInfoInputs.cache
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.AssemblyInfo.cs
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.csproj.CoreCompileInputs.cache
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\scopedcss\bundle\KodaStore.MockShipping.styles.css
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.dll
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\refint\KodaStore.MockShipping.dll
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.pdb
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.genruntimeconfig.cache
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\ref\KodaStore.MockShipping.dll
+C:\Users\User01\Documents\_DATA D\Batch 1\Example\WEEK 7\TEST\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.sourcelink.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\bin\Debug\net10.0\appsettings.Development.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\bin\Debug\net10.0\appsettings.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.staticwebassets.endpoints.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.exe
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.deps.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.runtimeconfig.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.dll
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\bin\Debug\net10.0\KodaStore.MockShipping.pdb
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.AssemblyInfoInputs.cache
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.AssemblyInfo.cs
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.csproj.CoreCompileInputs.cache
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.MvcApplicationPartsAssemblyInfo.cache
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.sourcelink.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\rjimswa.dswa.cache.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\scopedcss\bundle\KodaStore.MockShipping.styles.css
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\staticwebassets.build.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\staticwebassets.build.json.cache
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\staticwebassets.development.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\swae.build.ex.cache
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.dll
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\refint\KodaStore.MockShipping.dll
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.pdb
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\KodaStore.MockShipping.genruntimeconfig.cache
+E:\code\koda-projects\day20-best-practices\koda-b1-observability-net\KodaStore.MockShipping\obj\Debug\net10.0\ref\KodaStore.MockShipping.dll

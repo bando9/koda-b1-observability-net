@@ -1,0 +1,5 @@
+@baseUrl = http://localhost:5231
+
+### Normal Request
+GET {{baseUrl}}/api/v1/demo/shipping?scenario=normal
+Accept: application/json
